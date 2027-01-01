@@ -46,6 +46,7 @@ Each entry links to the official Chrome Web Store listing (or the publisher’s 
 - [Toby: Tab Manager & Session Saver](https://chromewebstore.google.com/detail/toby-tab-manager-session/hddnkoipeenegfoeaoibdmnaalmgkpip) - Save windows as sessions, organize tabs into collections, and restore work across devices.
 - [Session Buddy - Tab & Bookmark Manager](https://chromewebstore.google.com/detail/session-buddy-tab-bookmar/edacconmaakjimmfgnblocblbcdcpbko) - Save, restore, and search browser sessions locally, including recovery after a crash or restart.
 - [Notion Web Clipper](https://chromewebstore.google.com/detail/notion-web-clipper/knheggckgoiihginacbkhaalnibhilkk) - Save any web page into a Notion workspace or database with one click.
+- [Typed & Kept](https://chromewebstore.google.com/detail/typed-kept/enjagphffakmfjojhicggegghdpeffhh?utm_source=github&utm_medium=awesome-list&utm_campaign=b1_outbox&utm_content=20270101pm-bsg3452gwd-awesome-chrome-extentions) - Saves text typed in web forms locally and restores it after a crash, refresh or timeout.
 
 ## Design & UI
 
